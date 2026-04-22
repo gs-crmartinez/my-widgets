@@ -1,6 +1,6 @@
 {
-  "title": "Countries React",
-  "description": "A widget built with React and the Widget SDK.",
+  "title": "Calculator React",
+  "description": "A calculator widget built with React and the Widget SDK.",
   "category": "Demo",
   "imageSrc": "thumbnail.png",
   "source": {
@@ -13,7 +13,7 @@
         "name": "title",
         "type": "text",
         "label": "Title",
-        "defaultValue": "Countries React",
+        "defaultValue": "Calculator React",
         "rules": {
           "required": true
         }
@@ -22,12 +22,12 @@
         "name": "description",
         "type": "text",
         "label": "Description",
-        "defaultValue": "A widget built with React and the Widget SDK."
+        "defaultValue": "A calculator widget built with React and the Widget SDK."
       }
     ]
   },
   "defaultConfig": {
-    "title": "Countries React",
-    "description": "A widget built with React and the Widget SDK."
+    "title": "Calculator React",
+    "description": "A calculator widget built with React and the Widget SDK."
   }
 }
