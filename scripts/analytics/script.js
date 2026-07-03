@@ -1,13 +1,15 @@
 (function () {
   "use strict";
 
+  var BUILD = "2026-07-03-cache-e2e";
+
   var EVENTS = {
     IMPRESSION: "widget_impression",
     CLICK: "widget_click",
   };
 
   function track(eventName, data) {
-    console.log("[analytics]", eventName, data);
+    console.log("[analytics]", BUILD, eventName, data);
     if (window.CustomEvent) {
       document.dispatchEvent(
         new CustomEvent("widget:analytics", {
